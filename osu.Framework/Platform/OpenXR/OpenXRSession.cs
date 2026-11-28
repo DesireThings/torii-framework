@@ -799,7 +799,7 @@ namespace osu.Framework.Platform.OpenXR
                 };
 
                 XrUtil.WriteString(createInfo.applicationInfo.applicationName, (int)XrConstants.XR_MAX_APPLICATION_NAME_SIZE, platform.ApplicationName);
-                XrUtil.WriteString(createInfo.applicationInfo.engineName, (int)XrConstants.XR_MAX_ENGINE_NAME_SIZE, "osu!framework");
+                XrUtil.WriteString(createInfo.applicationInfo.engineName, (int)XrConstants.XR_MAX_ENGINE_NAME_SIZE, "torii-framework");
                 createInfo.applicationInfo.applicationVersion = 1;
                 createInfo.applicationInfo.engineVersion = 1;
                 createInfo.applicationInfo.apiVersion = XrConstants.XR_API_VERSION_1_0;

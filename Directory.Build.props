@@ -43,14 +43,14 @@
     <AnalysisModeUsage>Default</AnalysisModeUsage>
   </PropertyGroup>
   <PropertyGroup Label="NuGet">
-    <Authors>ppy Pty Ltd</Authors>
-    <Company>ppy Pty Ltd</Company>
+    <Authors>Torii Project</Authors>
+    <Company>Torii Project</Company>
     <Copyright>Copyright (c) 2024 ppy Pty Ltd</Copyright>
     <Product>Torii Framework</Product>
     <PackageReleaseNotes>Automated release.</PackageReleaseNotes>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageIcon>icon.png</PackageIcon>
-    <PackageProjectUrl>https://github.com/ppy/osu-framework</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/ppy/osu-framework</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/ShikkesoraSIM/torii-framework</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ShikkesoraSIM/torii-framework</RepositoryUrl>
   </PropertyGroup>
 </Project>
